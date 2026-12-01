@@ -21,10 +21,10 @@ import (
 )
 
 const (
-	// v7 adds the container command execution API.
-	APIVersion = 7
-	// job exec requires the v7 endpoint and has no equivalent fallback.
-	MinSupportedBackendAPIVersion    = 7
+	// v10 adds administrator scope and acknowledgement to job exec.
+	APIVersion = 10
+	// Administrator job exec requires v10 scope handling and acknowledgement.
+	MinSupportedBackendAPIVersion    = 10
 	APIVersionHeader                 = "X-Crater-API-Version"
 	defaultDevelopmentProductVersion = "dev"
 	defaultDevelopmentBuildType      = "development"
